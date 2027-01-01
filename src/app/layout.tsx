@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s — Vitaly Zelenov",
   },
   description:
-    "Full-stack developer, four months in. Real products shipped with Claude Code + Cursor: MedKompas (healthtech marketplace), newforms (form-analytics SaaS), and the open CLAUDE.md Generator. Open for contract.",
+    "Full-stack developer, four months in. Real products shipped with Claude Code + Cursor: MedKompas (regional healthcare price catalog), newforms (form-analytics SaaS), and the open CLAUDE.md Generator. Open for contract.",
   metadataBase: new URL(SITE_URL),
   keywords: [
     "Vitaly Zelenov",

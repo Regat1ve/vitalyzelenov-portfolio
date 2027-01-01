@@ -50,7 +50,7 @@ const dict = {
     // About
     "about.eyebrow": "About",
     "about.p1":
-      "I started coding seriously in March 2026. Instead of grinding tutorials for a year, I picked a real problem — bootstrapping a medical-tourism marketplace inside Russia — and shipped MedKompas with Claude Code alongside me. Five months in, the marketplace is live and taking patient enquiries while we line up the first clinics.",
+      "I started coding seriously in March 2026. I picked a real problem: helping patients compare published healthcare prices closer to home. I co-built MedKompas with AI coding tools. The catalog is live in Moscow Oblast, and clinic onboarding for callback requests is still in progress.",
     "about.p2":
       "The uncomfortable truth is that AI writes a lot of good code and even more code you should never merge. My advantage is not typing speed. It is knowing what to keep, what to cut, and what Claude cannot decide for you: schema shape, auth boundaries, the trade-offs a co-founder actually cares about.",
     "about.p3.pre": "I am opening my calendar for contract and freelance work with founders who want someone to ",
@@ -187,21 +187,21 @@ const dict = {
 
     // Project card content (per project)
     "project.medkompas.role": "Co-founder, full-stack",
-    "project.medkompas.timeline": "4 months, part-time (Mar–Jul 2026)",
+    "project.medkompas.timeline": "Since March 2026, part-time",
     "project.medkompas.summary":
-      "Healthtech marketplace for medical tourism inside Russia. Map + filters + booking flow, connecting clinics with domestic and inbound patients. Deployed and taking patient enquiries, pre-launch on the clinic side.",
+      "MedKompas is a live catalog of clinics and published prices for planned care in Moscow Oblast. I co-built the catalog and worked on its callback request flow. Clinic onboarding is still in progress.",
     "project.medkompas.imageAlt":
-      "MedKompas homepage — search bar, region stats, 17 doctors listed",
+      "MedKompas catalog, early homepage screenshot",
     "project.medkompas.b1":
-      "Vite + React 19 + TypeScript on the client. One flow (map + booking), no SSR gymnastics over MapLibre.",
+      "Vite + React 19 + TypeScript on the client. Search, filters and a clinic map help patients compare published offers.",
     "project.medkompas.b2":
-      "Express + Prisma + Postgres on the server. Wrote the JWT + bcrypt + rate-limit stack from scratch, no black-box RLS.",
+      "Express and PostgreSQL via pg on the server, with shared API types, input validation and authentication.",
     "project.medkompas.b3":
-      "MapLibre + OSM ingestion pipeline in Python (~800 LOC) instead of Google Maps. Free tiles, own styling, no vendor lock.",
+      "MapLibre for the clinic map, with a list view when WebGL2 is unavailable.",
     "project.medkompas.b4":
-      "i18next for RU/EN, CN/AR staged. Medical tourism is inbound too.",
+      "Callback requests are saved before email notification is attempted. Requests are not appointment bookings.",
     "project.medkompas.b5":
-      "Beget hosting, Apache + .htaccess. Clinics trust RU-hosted TLS.",
+      "Nginx serves the frontend and proxies the API. Only approved, callback-enabled clinics can receive requests.",
 
     "project.newforms.role": "Solo dev · OVERKON side project",
     "project.newforms.timeline": "In active development (Jul 2026)",
@@ -284,7 +284,7 @@ const dict = {
     // About
     "about.eyebrow": "Обо мне",
     "about.p1":
-      "Всерьёз начал кодить в марте 2026-го. Вместо года туториалов взял реальную задачу — начать двигать медицинский туризм внутри России — и вытащил MedKompas вместе с Claude Code. Пять месяцев спустя маркетплейс работает и собирает заявки от пациентов, клиники — следующий шаг.",
+      "Всерьёз начал кодить в марте 2026-го. Взял реальную задачу: помочь пациентам сравнивать опубликованные цены на лечение ближе к дому. Вместе с ИИ-инструментами участвовал в разработке МедКомпаса. Каталог работает в Подмосковье; подключение клиник к заявкам на обратный звонок ещё впереди.",
     "about.p2":
       "Правда в том, что AI пишет много хорошего кода и ещё больше кода, который никогда не стоит мёржить. Моё преимущество — не скорость набора. Это понимание, что оставить, что вырезать, и что Claude за тебя не решит: форма схемы, границы авторизации, компромиссы, которые волнуют реального сооснователя.",
     "about.p3.pre":
@@ -422,21 +422,21 @@ const dict = {
 
     // Project card content (per project)
     "project.medkompas.role": "Сооснователь, full-stack",
-    "project.medkompas.timeline": "5 месяцев, part-time (март–август 2026)",
+    "project.medkompas.timeline": "С марта 2026 года, неполный день",
     "project.medkompas.summary":
-      "Healthtech-маркетплейс для медицинского туризма внутри России. Карта + фильтры + бронирование, связывает клиники с российскими и въездными пациентами. Развёрнут и собирает заявки от пациентов, по клиникам — стадия pre-launch.",
+      "МедКомпас — действующий каталог клиник и опубликованных цен на плановое лечение в Подмосковье. Участвовал в разработке каталога и формы обратного звонка. Подключение клиник к заявкам ещё впереди.",
     "project.medkompas.imageAlt":
-      "Главная MedKompas — поиск, статистика по регионам, список из 17 врачей",
+      "МедКомпас, скриншот ранней версии главной страницы каталога",
     "project.medkompas.b1":
-      "На клиенте — Vite + React 19 + TypeScript. Один флоу (карта + бронирование), без SSR-гимнастики поверх MapLibre.",
+      "Vite + React 19 + TypeScript на клиенте. Поиск, фильтры и карта клиник помогают сравнить опубликованные предложения.",
     "project.medkompas.b2":
-      "На сервере — Express + Prisma + Postgres. JWT + bcrypt + rate-limit написал с нуля, без чёрного ящика RLS.",
+      "Express и PostgreSQL через pg на сервере, общие типы API, валидация данных и авторизация.",
     "project.medkompas.b3":
-      "MapLibre + пайплайн ETL для OSM на Python (~800 строк) вместо Google Maps. Бесплатные тайлы, своя стилистика, никакого вендор-лока.",
+      "MapLibre для карты клиник; если WebGL2 недоступен, остаётся список.",
     "project.medkompas.b4":
-      "i18next для RU/EN, CN/AR — на очереди. Медицинский туризм двусторонний.",
+      "Заявка на обратный звонок сохраняется до попытки отправить уведомление по почте. Это не онлайн-запись к врачу.",
     "project.medkompas.b5":
-      "Хостинг Beget, Apache + .htaccess. Клиникам важен TLS на российских серверах.",
+      "Nginx отдаёт фронтенд и проксирует API. Приём заявок доступен только подтверждённым клиникам с включённым обратным звонком.",
 
     "project.newforms.role": "Соло-разработчик · сайд-проект OVERKON",
     "project.newforms.timeline": "В активной разработке (июль 2026)",

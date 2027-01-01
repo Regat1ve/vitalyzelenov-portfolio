@@ -26,12 +26,17 @@ const linkKey: Record<string, string> = {
 export function ProjectCard({ project }: { project: Project }) {
   const t = useT();
   const base = `project.${project.slug}`;
+  const translated = (field: string, fallback: string) => {
+    const key = `${base}.${field}`;
+    const value = t(key);
+    return value === key ? fallback : value;
+  };
   return (
     <article className="rounded-lg border border-[color:var(--color-border)] bg-[color:var(--color-card)] overflow-hidden hover:border-[color:var(--color-accent)]/50 transition-colors">
       <div className="relative w-full aspect-[16/9] bg-[color:var(--color-code)]">
         <Image
           src={project.image}
-          alt={t(`${base}.imageAlt`)}
+          alt={translated("imageAlt", project.imageAlt)}
           fill
           sizes="(max-width: 768px) 100vw, 800px"
           className="object-cover"
@@ -47,17 +52,17 @@ export function ProjectCard({ project }: { project: Project }) {
           </span>
         </div>
         <p className="text-sm text-[color:var(--color-muted)] mb-1">
-          {t(`${base}.role`)}
+          {translated("role", project.role)}
         </p>
         <p className="text-xs font-mono text-[color:var(--color-muted)] mb-4">
-          {t(`${base}.timeline`)}
+          {translated("timeline", project.timeline)}
         </p>
-        <p className="text-base leading-relaxed mb-4">{t(`${base}.summary`)}</p>
+        <p className="text-base leading-relaxed mb-4">{translated("summary", project.summary)}</p>
         <ul className="space-y-1.5 mb-5 text-sm text-[color:var(--color-muted)]">
           {project.bullets.map((b, i) => (
             <li key={b} className="flex gap-2">
               <span className="text-[color:var(--color-accent)] flex-shrink-0">→</span>
-              <span>{t(`${base}.b${i + 1}`)}</span>
+              <span>{translated(`b${i + 1}`, b)}</span>
             </li>
           ))}
         </ul>
